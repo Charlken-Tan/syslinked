@@ -791,6 +791,21 @@
             }
         }
 
+        /* ===== Cases & Founder ===== */
+        .cases-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .case-card { background: var(--bg-white); border: 1px solid var(--border-color); border-radius: var(--radius); padding: 32px 28px; box-shadow: var(--shadow-sm); }
+        .case-card .case-tag { display: inline-block; font-size: 12px; font-weight: 600; color: var(--primary); background: var(--primary-light); padding: 4px 10px; border-radius: 20px; margin-bottom: 12px; }
+        .case-card h3 { font-size: 20px; font-weight: 600; margin-bottom: 14px; }
+        .case-card dt { font-size: 13px; font-weight: 600; color: var(--text-dark); margin-top: 12px; }
+        .case-card dd { font-size: 15px; color: var(--text-muted); line-height: 1.7; margin: 4px 0 0; }
+        .founder-card { background: var(--bg-white); border: 1px solid var(--border-color); border-radius: var(--radius); padding: 32px 28px; box-shadow: var(--shadow-sm); }
+        .founder-card h3 { font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+        .founder-card .role { color: var(--primary); font-weight: 600; font-size: 14px; margin-bottom: 18px; }
+        .founder-card ul { list-style: none; padding: 0; margin: 0; }
+        .founder-card li { padding: 10px 0; border-top: 1px solid var(--border-color); font-size: 15px; color: var(--text-muted); }
+        .founder-card li strong { color: var(--text-dark); }
+        @media (max-width: 900px) { .cases-grid { grid-template-columns: 1fr; } }
+
         @media (max-width: 480px) {
             .hero {
                 height: 400px;
@@ -826,6 +841,8 @@
                 <li><a href="#home" class="active" data-i18n="nav_home">首页</a></li>
                 <li><a href="#services" data-i18n="nav_services">“领息”服务</a></li>
                 <li><a href="#solutions" data-i18n="nav_solutions">解决方案</a></li>
+                <li><a href="#cases" data-i18n="nav_cases">项目案例</a></li>
+                <li><a href="#founder" data-i18n="nav_founder">创办人</a></li>
                 <li><a href="#about" data-i18n="nav_about">关于我们</a></li>
                 <li class="lang-switcher">
                     <button id="langZh" class="active">中文</button>
@@ -961,10 +978,70 @@
                         <li data-i18n="sol_li6">项目工程管理</li>
                     </ul>
                     <br>
-                    <a href="#" class="btn btn-primary" data-i18n="solutions_btn">查看详情 →</a>
+                    <a href="#cases" class="btn btn-primary" data-i18n="solutions_btn">查看案例 →</a>
                 </div>
                 <div class="solutions-image">
                     <img src="/images/solution.jpg" alt="Solution" style="width:100%; height:auto; border-radius:12px;">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CASES ===== -->
+    <section class="section section-alt" id="cases">
+        <div class="container">
+            <div class="section-header">
+                <span class="label" data-i18n="cases_label">Selected Projects</span>
+                <h2 data-i18n="cases_title">项目案例</h2>
+                <span class="sub" data-i18n="cases_sub">客户名称按保密要求不公开</span>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <span class="case-tag" data-i18n="case1_tag">装备制造 · 订单管理</span>
+                    <h3 data-i18n="case1_title">江苏某装备制造集团：订单管理系统</h3>
+                    <dl>
+                        <dt data-i18n="case_need">客户需要</dt>
+                        <dd data-i18n="case1_need">把订单从接单到交付的流转和审批搬到线上，各部门按同一套规则处理。</dd>
+                        <dt data-i18n="case_did">我们做了什么</dt>
+                        <dd data-i18n="case1_did">三人实施团队与客户方顾问合作，梳理订单流程和审批规则，在 Actionsoft BPM 平台上完成订单管理系统的设计与实施。</dd>
+                    </dl>
+                </div>
+                <div class="case-card">
+                    <span class="case-tag" data-i18n="case2_tag">物流 · 跨组织流程</span>
+                    <h3 data-i18n="case2_title">某全国性物流企业：双组织流程</h3>
+                    <dl>
+                        <dt data-i18n="case_need">客户需要</dt>
+                        <dd data-i18n="case2_need">两个组织共用同一套流程时，明确各自的岗位、数据归属和交接责任。</dd>
+                        <dt data-i18n="case_did">我们做了什么</dt>
+                        <dd data-i18n="case2_did">担任流程顾问及项目经理，设计跨组织的审批与交接流程，并与开发人员配合在 BPM 平台上实施。</dd>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOUNDER ===== -->
+    <section class="section" id="founder">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="label" data-i18n="founder_label">Founder</span>
+                    <h2 data-i18n="founder_title">把公司的<span>做事方式</span><br>变成能执行的规则</h2>
+                    <p data-i18n="founder_p1">创办人 Charlken Tan 在上海做了九年 BPM 与审批流程系统，担任顾问、项目经理及联合创办人；此前在企业内部负责管理报表、现金流、预算及 OA 系统五年。</p>
+                    <p data-i18n="founder_p2">他擅长把口头流程整理成审批规则、流程图和系统规格，让开发人员照着做、使用者照着用、财务能核对。</p>
+                    <p data-i18n="founder_p3">现驻马来西亚（UTC+8），以线上方式承接东南亚及中国客户的流程梳理、审批设计和系统规格项目。</p>
+                    <a href="mailto:charlken.tan@syslinked.com" class="btn btn-primary" data-i18n="founder_btn">发邮件讨论你的流程</a>
+                </div>
+                <div class="founder-card">
+                    <h3>Charlken Tan</h3>
+                    <div class="role" data-i18n="founder_role">创办人 · BPM 流程顾问</div>
+                    <ul>
+                        <li data-i18n="founder_f1"><strong>14 年</strong> 企业管理与流程系统经验</li>
+                        <li data-i18n="founder_f2"><strong>平台：</strong>Actionsoft BPM、Excel 规则工具</li>
+                        <li data-i18n="founder_f3"><strong>学历：</strong>Monash University 商学士（会计、银行与金融）</li>
+                        <li data-i18n="founder_f4"><strong>语言：</strong>中文、英文、粤语</li>
+                        <li data-i18n="founder_f5"><strong>所在地：</strong>马来西亚 · UTC+8 · 远程合作</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -978,7 +1055,7 @@
                 <p style="font-size: 18px; opacity: 0.85; max-width: 560px; margin: 0 auto 24px;" data-i18n="cta_desc">专注企业流程管理平台建设，以达到更高的管理效率</p>
                 <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
                     <a href="#services" class="btn" style="background: #fff; color: var(--primary); border: none;" data-i18n="cta_btn1">了解服务</a>
-                    <a href="#about" class="btn" style="background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.3);" data-i18n="cta_btn2">关于我们</a>
+                    <a href="mailto:charlken.tan@syslinked.com" class="btn" style="background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.3);" data-i18n="cta_btn2">联系我们</a>
                 </div>
             </div>
         </div>
@@ -999,6 +1076,7 @@
                         <li>📞 +86 (21) 6762 6818</li>
                         <li>📠 +86 (21) 6762 0706</li>
                         <li>✉️ <a href="mailto:charlken.tan@syslinked.com">charlken.tan@syslinked.com</a></li>
+                        <li data-i18n="footer_remote">🌏 远程服务：马来西亚（UTC+8），支持线上合作</li>
                     </ul>
                 </div>
                 <div>
@@ -1007,6 +1085,8 @@
                         <li><a href="#home" data-i18n="nav_home">首页</a></li>
                         <li><a href="#services" data-i18n="nav_services">“领息”服务</a></li>
                         <li><a href="#solutions" data-i18n="nav_solutions">解决方案</a></li>
+                        <li><a href="#cases" data-i18n="nav_cases">项目案例</a></li>
+                        <li><a href="#founder" data-i18n="nav_founder">创办人</a></li>
                         <li><a href="#about" data-i18n="nav_about">关于我们</a></li>
                     </ul>
                 </div>
@@ -1045,6 +1125,8 @@
                 'nav_services': '“领息”服务',
                 'nav_solutions': '解决方案',
                 'nav_about': '关于我们',
+                'nav_cases': '项目案例',
+                'nav_founder': '创办人',
 
                 // Hero 第一张幻灯片
                 'hero1_tag': 'BPM · 企业流程管理',
@@ -1094,95 +1176,147 @@
                 'sol_li4': '营运管理',
                 'sol_li5': '统一门户与集成',
                 'sol_li6': '项目工程管理',
-                'solutions_btn': '查看详情 →',
+                'solutions_btn': '查看案例 →',
+
+                // Cases
+                'cases_label': 'Selected Projects',
+                'cases_title': '项目案例',
+                'cases_sub': '客户名称按保密要求不公开',
+                'case_need': '客户需要',
+                'case_did': '我们做了什么',
+                'case1_tag': '装备制造 · 订单管理',
+                'case1_title': '江苏某装备制造集团：订单管理系统',
+                'case1_need': '把订单从接单到交付的流转和审批搬到线上，各部门按同一套规则处理。',
+                'case1_did': '三人实施团队与客户方顾问合作，梳理订单流程和审批规则，在 Actionsoft BPM 平台上完成订单管理系统的设计与实施。',
+                'case2_tag': '物流 · 跨组织流程',
+                'case2_title': '某全国性物流企业：双组织流程',
+                'case2_need': '两个组织共用同一套流程时，明确各自的岗位、数据归属和交接责任。',
+                'case2_did': '担任流程顾问及项目经理，设计跨组织的审批与交接流程，并与开发人员配合在 BPM 平台上实施。',
+
+                // Founder
+                'founder_label': 'Founder',
+                'founder_title': '把公司的<span>做事方式</span><br>变成能执行的规则',
+                'founder_p1': '创办人 Charlken Tan 在上海做了九年 BPM 与审批流程系统，担任顾问、项目经理及联合创办人；此前在企业内部负责管理报表、现金流、预算及 OA 系统五年。',
+                'founder_p2': '他擅长把口头流程整理成审批规则、流程图和系统规格，让开发人员照着做、使用者照着用、财务能核对。',
+                'founder_p3': '现驻马来西亚（UTC+8），以线上方式承接东南亚及中国客户的流程梳理、审批设计和系统规格项目。',
+                'founder_btn': '发邮件讨论你的流程',
+                'founder_role': '创办人 · BPM 流程顾问',
+                'founder_f1': '<strong>14 年</strong> 企业管理与流程系统经验',
+                'founder_f2': '<strong>平台：</strong>Actionsoft BPM、Excel 规则工具',
+                'founder_f3': '<strong>学历：</strong>Monash University 商学士（会计、银行与金融）',
+                'founder_f4': '<strong>语言：</strong>中文、英文、粤语',
+                'founder_f5': '<strong>所在地：</strong>马来西亚 · UTC+8 · 远程合作',
 
                 // CTA
                 'cta_title': '我们专注于流程梳理和管理效率',
                 'cta_desc': '专注企业流程管理平台建设，以达到更高的管理效率',
                 'cta_btn1': '了解服务',
-                'cta_btn2': '关于我们',
+                'cta_btn2': '联系我们',
 
                 // Footer
                 'footer_brand': '领息 <span>科技</span>',
                 'footer_brand_desc': '领息（上海）企业管理咨询有限公司<br>专注企业流程管理BPM，提供咨询、实施、运维一站式服务',
                 'footer_contact_title': '联系方式',
                 'footer_address': '📍 上海市松江区泗泾镇打铁桥路58号',
+                'footer_remote': '🌏 远程服务：马来西亚（UTC+8），支持线上合作',
                 'footer_links_title': '快速链接',
                 'footer_services_title': '服务范围',
                 'footer_copyright': '© 2026 领息（上海）企业管理咨询有限公司 版权所有',
             },
             en: {
-                'page_title': 'SysLinked · Management Consulting',
-                // 品牌 & 导航
+                'page_title': 'SysLinked · BPM & Approval Workflow Consulting',
                 'brand_name': 'SysLinked',
                 'nav_home': 'Home',
                 'nav_services': 'Services',
                 'nav_solutions': 'Solutions',
-                'nav_about': 'About Us',
+                'nav_cases': 'Projects',
+                'nav_founder': 'Founder',
+                'nav_about': 'About',
 
-                // Hero Slide 1
-                'hero1_tag': 'BPM · Enterprise Process Management',
-                'hero1_title': 'Build Enterprise <strong>Process Management Systems</strong>',
-                'hero1_desc': 'Visualize your business and build a new-generation online management platform.',
-                'hero1_btn': 'Learn More →',
+                'hero1_tag': 'BPM · Approval Workflows',
+                'hero1_title': 'Turn the way your company works into <strong>clear, working workflows</strong>',
+                'hero1_desc': 'We map your processes, design the approval rules and help you put them on a system your team will actually use.',
+                'hero1_btn': 'See how →',
 
-                // Hero Slide 2
-                'hero2_tag': 'Digital Transformation · Efficiency',
-                'hero2_title': 'Make Management <strong>Visible & Traceable</strong>',
-                'hero2_desc': 'Move offline approval workflows online to achieve task traceability.',
-                'hero2_btn': 'Explore Services →',
+                'hero2_tag': 'Fewer chases · Clear ownership',
+                'hero2_title': 'Every request <strong>tracked from start to finish</strong>',
+                'hero2_desc': 'Move approvals out of email, WhatsApp and paper so everyone knows who acts next and why.',
+                'hero2_btn': 'Our services →',
 
-                // About
                 'about_label': 'About Us',
-                'about_title': 'We Focus on <span>Process Optimization</span><br>& Management Efficiency',
-                'about_p1': '<strong>We are a high-tech enterprise dedicated to enterprise informatization.</strong>',
-                'about_p2': 'We specialize in Business Process Management (BPM), providing consulting, development, and implementation services to numerous renowned enterprises. We have formed strategic partnerships with top BPM product vendors to deliver personalized services, BPM functional design, development, implementation, training, and support.',
-                'about_p3': 'Excels with its experienced talents and technology, delivering comprehensive BPM solutions and platforms to our clients.',
-                'about_btn': 'Learn More',
+                'about_title': 'Process design that <span>holds up</span><br>in daily work',
+                'about_p1': '<strong>SysLinked is a consulting firm focused on business process management (BPM).</strong>',
+                'about_p2': 'We have delivered consulting, design and implementation work for well-known companies in China, working with leading BPM platform vendors. Our work covers process design, configuration, implementation, training and ongoing support.',
+                'about_p3': 'What we bring is hands-on delivery experience: we know where approval rules break down, and we design for the exceptions as well as the normal path.',
+                'about_btn': 'Learn more',
 
-                // Services
                 'services_label': 'What We Offer',
                 'services_title': 'SysLinked Services',
-                'services_sub': 'SYSLINKED SERVICES',
-                's1_title': 'BPM Products',
-                's1_desc': 'Providing a PaaS platform centered on Low-Code and BPM.',
-                's2_title': 'Cloud Services',
-                's2_desc': 'Deep integration of PaaS and IaaS to offer secure and reliable cloud services.',
-                's3_title': 'Professional Training',
-                's3_desc': 'Enabling enterprises to rapidly create, optimize, and troubleshoot platform-based applications.',
-                's4_title': 'Solution Design',
-                's4_desc': 'Understanding client needs and providing optimal solutions.',
+                'services_sub': 'FROM FIRST WORKSHOP TO GO-LIVE',
+                's1_title': 'BPM Platforms',
+                's1_desc': 'Low-code BPM platforms, delivered as a service.',
+                's2_title': 'Cloud Hosting',
+                's2_desc': 'Secure, reliable hosting for your workflow platform.',
+                's3_title': 'Training',
+                's3_desc': 'Hands-on training so your team can build, adjust and troubleshoot its own workflows.',
+                's4_title': 'Process & Solution Design',
+                's4_desc': 'We learn how your business really runs, then design the process, approval rules and system scope.',
                 's5_title': 'Implementation',
-                's5_desc': 'Implementing projects on the BPM platform and ensuring successful go-live.',
-                's6_title': 'Operations & Maintenance',
-                's6_desc': 'Providing 5x8 manual technical support.',
+                's5_desc': 'We build the agreed design on the BPM platform and see it through to go-live.',
+                's6_title': 'Support',
+                's6_desc': 'Support from real people, Monday to Friday, 8 hours a day (UTC+8).',
 
-                // Solutions
                 'solutions_label': 'Solutions',
-                'solutions_title': 'Our <span>Solutions</span>',
-                'solutions_p1': 'Based on the BPM platform, we provide HR management, OA applications, financial management, operations management, unified portal, system integration, and project engineering management solutions.',
-                'solutions_p2': 'Moving offline approval workflows online to enhance management control, traceability, and visualization.',
-                'sol_li1': 'HR Management',
-                'sol_li2': 'OA Applications',
-                'sol_li3': 'Financial Management',
-                'sol_li4': 'Operations Management',
-                'sol_li5': 'Unified Portal & Integration',
-                'sol_li6': 'Project Engineering Management',
-                'solutions_btn': 'View Details →',
+                'solutions_title': 'What we <span>build</span>',
+                'solutions_p1': 'On a BPM platform we design and deliver workflows for HR, office administration, finance, operations, project management, plus a unified portal that connects your other systems.',
+                'solutions_p2': 'The goal is simple: approval rules move from people\'s heads and paper into one system, so every task can be tracked and managers can see where work is stuck.',
+                'sol_li1': 'HR management',
+                'sol_li2': 'Office administration',
+                'sol_li3': 'Finance & expense approval',
+                'sol_li4': 'Operations',
+                'sol_li5': 'Unified portal & integration',
+                'sol_li6': 'Project management',
+                'solutions_btn': 'See our projects →',
 
-                // CTA
-                'cta_title': 'We Focus on Process Optimization & Management Efficiency',
-                'cta_desc': 'Dedicated to building enterprise process management platforms to achieve higher efficiency.',
-                'cta_btn1': 'Learn More',
-                'cta_btn2': 'About Us',
+                'cases_label': 'Selected Projects',
+                'cases_title': 'Project examples',
+                'cases_sub': 'Client names withheld for confidentiality',
+                'case_need': 'What the client needed',
+                'case_did': 'What we did',
+                'case1_tag': 'Manufacturing · Order management',
+                'case1_title': 'Equipment manufacturing group, Jiangsu: order management system',
+                'case1_need': 'Move order flow and approvals from enquiry to delivery onto one system, so every department follows the same rules.',
+                'case1_did': 'A three-person delivery team worked with the client\'s consultant to map the order process and approval rules, then designed and implemented the order management system on Actionsoft BPM.',
+                'case2_tag': 'Logistics · Cross-organization workflow',
+                'case2_title': 'National logistics company: dual-organization workflows',
+                'case2_need': 'Two organizations sharing one process needed clear roles, data ownership and hand-off responsibility.',
+                'case2_did': 'Acted as process consultant and project manager, designed the cross-organization approval and hand-off workflows, and worked with a developer to implement them on a BPM platform.',
 
-                // Footer
-                'footer_brand': 'SysLinked <span>Tech</span>',
-                'footer_brand_desc': 'SysLinked (Shanghai) Enterprise Management Consulting Co., Ltd.<br>Focusing on BPM, offering consulting, implementation, and O&M services.',
-                'footer_contact_title': 'Contact Us',
-                'footer_address': '📍 No. 58, Datieqiao Road, Sijing Town, Songjiang District, Shanghai',
+                'founder_label': 'Founder',
+                'founder_title': 'Turning <span>how you work</span><br>into rules people can follow',
+                'founder_p1': 'Founder Charlken Tan spent nine years in Shanghai delivering BPM and approval workflow systems as consultant, project manager and co-founder, after five years running management reporting, cash flow, budgets and office automation inside a company.',
+                'founder_p2': 'He turns verbal processes into approval rules, process maps and system specifications that developers can build, users can follow and finance can check.',
+                'founder_p3': 'Now based in Malaysia (UTC+8), he works remotely with clients in Southeast Asia, China and beyond on process mapping, approval design and system specifications.',
+                'founder_btn': 'Email us about your process',
+                'founder_role': 'Founder · BPM Process Consultant',
+                'founder_f1': '<strong>14 years</strong> in management and process systems',
+                'founder_f2': '<strong>Platforms:</strong> Actionsoft BPM, Excel rule tools',
+                'founder_f3': '<strong>Education:</strong> Monash University, Bachelor of Business and Commerce',
+                'founder_f4': '<strong>Languages:</strong> English, Mandarin, Cantonese',
+                'founder_f5': '<strong>Location:</strong> Malaysia · UTC+8 · remote',
+
+                'cta_title': 'Is your approval process living in inboxes and chat groups?',
+                'cta_desc': 'Send us how it works today, even as rough notes, and we\'ll tell you what we would fix first.',
+                'cta_btn1': 'Our services',
+                'cta_btn2': 'Contact us',
+
+                'footer_brand': 'SysLinked <span>Consulting</span>',
+                'footer_brand_desc': 'SysLinked (Shanghai) Enterprise Management Consulting Co., Ltd.<br>BPM consulting, implementation and support.',
+                'footer_contact_title': 'Contact',
+                'footer_address': '📍 No. 58, Datieqiao Road, Sijing Town, Songjiang District, Shanghai, China',
+                'footer_remote': '🌏 Remote projects: Malaysia (UTC+8)',
                 'footer_links_title': 'Quick Links',
-                'footer_services_title': 'Our Services',
+                'footer_services_title': 'Services',
                 'footer_copyright': '© 2026 SysLinked (Shanghai) Enterprise Management Consulting Co., Ltd. All rights reserved.',
             }
         };
